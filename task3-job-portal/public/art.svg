@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <style>
+    .float { animation: float 4s ease-in-out infinite; }
+    .slow { animation: float 5s ease-in-out -2s infinite; }
+    .pulse { animation: pulse 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes float { 50% { transform: translateY(-14px); } }
+    @keyframes pulse { 50% { transform: scale(1.18); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <circle cx="200" cy="150" r="130" fill="#fff" opacity="0.15"/>
+  <!-- briefcase -->
+  <g class="float">
+    <path d="M165 115V95c0-8 6-14 14-14h42c8 0 14 6 14 14v20" fill="none" stroke="#2b2d5c" stroke-width="12"/>
+    <rect x="95" y="112" width="210" height="135" rx="18" fill="#ff9f43"/>
+    <path d="M95 165h210" stroke="#2b2d5c" stroke-width="8"/>
+    <rect x="182" y="150" width="36" height="30" rx="6" fill="#ffd166"/>
+  </g>
+  <!-- resume sheet -->
+  <g class="slow">
+    <rect x="35" y="55" width="75" height="95" rx="8" fill="#fff"/>
+    <circle cx="55" cy="78" r="10" fill="#7f5af0"/>
+    <path d="M72 75h26M72 85h18M48 103h50M48 117h50M48 131h34" stroke="#b8b8d1" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- success tick -->
+  <g class="pulse">
+    <circle cx="320" cy="85" r="34" fill="#2cb67d"/>
+    <path d="M304 86l11 11 21-23" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <ellipse cx="200" cy="270" rx="95" ry="9" fill="#000" opacity="0.15"/>
+</svg>
