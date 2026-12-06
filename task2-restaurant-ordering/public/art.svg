@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <style>
+    .steam { animation: steam 2.5s ease-in-out infinite; }
+    .float { animation: float 4s ease-in-out infinite; }
+    @keyframes steam { 0% { opacity: 0; transform: translateY(15px); } 50% { opacity: 1; } 100% { opacity: 0; transform: translateY(-20px); } }
+    @keyframes float { 50% { transform: translateY(-14px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <circle cx="200" cy="150" r="130" fill="#fff" opacity="0.15"/>
+  <!-- steam -->
+  <g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round">
+    <path class="steam" d="M160 130c-18-20 18-30 0-55"/>
+    <path class="steam" style="animation-delay:.8s" d="M200 125c-18-22 18-35 0-62"/>
+    <path class="steam" style="animation-delay:1.6s" d="M240 130c-18-20 18-30 0-55"/>
+  </g>
+  <!-- bowl of food -->
+  <ellipse cx="200" cy="165" rx="105" ry="24" fill="#ffd166"/>
+  <circle cx="165" cy="160" r="13" fill="#e63946"/>
+  <circle cx="205" cy="155" r="16" fill="#6ab04c"/>
+  <circle cx="240" cy="164" r="12" fill="#f77f00"/>
+  <path d="M95 168c5 55 50 82 105 82s100-27 105-82c-50 30-160 30-210 0Z" fill="#fff"/>
+  <path d="M135 215c40 18 90 18 130 0" stroke="#e63946" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <ellipse cx="200" cy="260" rx="75" ry="9" fill="#000" opacity="0.15"/>
+  <!-- floating ingredients -->
+  <g class="float">
+    <path d="M60 95c30-30 55-5 20 25-25 10-35-5-20-25Z" fill="#6ab04c"/>
+    <circle cx="335" cy="110" r="22" fill="#e63946"/>
+    <path d="M325 90l10 8 10-8" stroke="#2d6a4f" stroke-width="6" fill="none"/>
+  </g>
+</svg>
