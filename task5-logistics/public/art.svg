@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <style>
+    .bounce { animation: bounce .8s ease-in-out infinite; }
+    .road { animation: road 1s linear infinite; }
+    .wheel { animation: spin 1.2s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .pin { animation: pin 2s ease-in-out infinite; }
+    @keyframes bounce { 50% { transform: translateY(-4px); } }
+    @keyframes road { to { stroke-dashoffset: 60; } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes pin { 50% { transform: translateY(-14px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <circle cx="200" cy="150" r="130" fill="#fff" opacity="0.15"/>
+  <!-- road -->
+  <path d="M30 245h340" stroke="#2b2d5c" stroke-width="26" stroke-linecap="round"/>
+  <path class="road" d="M30 245h340" stroke="#fff" stroke-width="4" stroke-dasharray="30 30"/>
+  <!-- truck -->
+  <g class="bounce">
+    <rect x="70" y="120" width="165" height="90" rx="10" fill="#fff"/>
+    <path d="M95 150h110M95 172h75" stroke="#ff9f43" stroke-width="9" stroke-linecap="round"/>
+    <path d="M242 145h50l35 35v30h-85Z" fill="#ff9f43"/>
+    <path d="M254 155h32l22 24h-54Z" fill="#bfe9ff"/>
+  </g>
+  <g fill="#2b2d5c" stroke="#fff" stroke-width="5" stroke-dasharray="12 8">
+    <circle class="wheel" cx="115" cy="218" r="22"/>
+    <circle class="wheel" cx="285" cy="218" r="22"/>
+  </g>
+  <!-- location pin -->
+  <g class="pin">
+    <path d="M320 45c-20 0-34 15-34 33 0 24 34 52 34 52s34-28 34-52c0-18-14-33-34-33Z" fill="#ff5d73"/>
+    <circle cx="320" cy="78" r="12" fill="#fff"/>
+  </g>
+</svg>
